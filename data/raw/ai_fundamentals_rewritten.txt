@@ -1,0 +1,13 @@
+
+    Artificial Intelligence is an area of computing concerned with
+    creating systems capable of activities usually requiring human
+    intelligence. Examples include learning, reasoning, understanding
+    language, perception, and making decisions.
+
+    Machine Learning is one part of AI. It allows computer systems to
+    discover patterns in data rather than depending entirely on
+    hand-coded instructions.
+
+    Deep Learning is a Machine Learning approach that uses neural
+    networks containing several layers to model complicated patterns.
+    

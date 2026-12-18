@@ -1,0 +1,4 @@
+Machine learning is a branch of artificial intelligence
+that enables computers to learn patterns from data.
+It uses algorithms to make predictions and improve
+performance through experience.

@@ -1,0 +1,23 @@
+
+[
+    {
+        "question": "What is artificial intelligence?",
+        "expected_answer": "Artificial intelligence is a field of computing focused on building systems capable of tasks that normally require human intelligence.",
+        "expected_source": "ai_fundamentals.txt"
+    },
+    {
+        "question": "What is machine learning?",
+        "expected_answer": "Machine learning is a subset of artificial intelligence that enables computers to learn patterns from data instead of relying entirely on hand-coded instructions.",
+        "expected_source": "ai_fundamentals.txt"
+    },
+    {
+        "question": "What is deep learning?",
+        "expected_answer": "Deep learning is a machine learning approach that uses neural networks with multiple layers.",
+        "expected_source": "ai_fundamentals.txt"
+    },
+    {
+        "question": "What are neural networks?",
+        "expected_answer": "Neural networks are computational models inspired by interconnected neurons that learn patterns from data.",
+        "expected_source": "neural_networks.docx"
+    }
+]
